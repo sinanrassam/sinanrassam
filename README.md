@@ -1,6 +1,6 @@
 ### Hi, I'm Sinan 👋
 
-Tech Lead at [Les Mills International](https://www.lesmills.com/) in Auckland, New Zealand. I lead the team behind LESMILLS Content and LESMILLS Instructor Content. I've built and run the backend services and React frontends behind LESMILLS+, LESMILLS Instructor and LESMILLS Content, used by members and instructors worldwide, and I'm on call for the services I ship.
+Technical Lead at [Les Mills International](https://www.lesmills.com/) in Auckland, New Zealand. I lead the team behind LESMILLS Content and LESMILLS Instructor Content. I've built and run the backend services and React frontends behind LESMILLS+, LESMILLS Instructor and LESMILLS Content, used by members and instructors worldwide, and I'm on call for the services I ship.
 
 **Day to day:** AWS (Lambda, API Gateway, SNS/SQS, DynamoDB), TypeScript, Node.js, React, GraphQL (AppSync), event-driven microservices, Playwright, Datadog and PagerDuty.
 
